@@ -2,251 +2,64 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=1080, height=1920">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap');
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  body {
-    width: 1080px;
-    height: 1920px;
-    background-color: #0B0B0D;
-    font-family: 'Barlow Condensed', sans-serif;
-    overflow: hidden;
-    position: relative;
-  }
-
-  /* Glow teal en el fondo inferior */
-  body::before {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 50%;
-    transform: translateX(-50%);
-    width: 900px; height: 700px;
-    background: radial-gradient(ellipse at center bottom, rgba(17,75,75,0.55) 0%, transparent 70%);
-    pointer-events: none;
-  }
-
-  .wrapper {
-    width: 1080px;
-    height: 1920px;
-    padding: 72px 60px 80px;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-  }
-
-  /* HEADER */
-  .header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 40px;
-  }
-
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-  }
-
-  .brand-icon {
-    width: 80px; height: 80px;
-    border-radius: 50%;
-    background: #114B4B;
-    border: 2px solid #1a6b6b;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 28px; color: #6ecece;
-  }
-
-  .brand-text { display: flex; flex-direction: column; }
-  .brand-name {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 900;
-    font-size: 38px;
-    color: #FFFFFF;
-    letter-spacing: 3px;
-    line-height: 1;
-  }
-  .brand-sub {
-    font-family: 'Barlow', sans-serif;
-    font-weight: 400;
-    font-size: 18px;
-    color: #6E7B7C;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-  }
-
-  /* TAG */
-  .tag-clientes {
-    background: #FF5C00;
-    color: #fff;
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 700;
-    font-size: 28px;
-    letter-spacing: 2px;
-    padding: 14px 30px;
-    border-radius: 50px;
-    text-transform: uppercase;
-  }
-
-  /* MAIN PHOTO */
-  .main-photo {
-    flex: 1;
-    border: 2px dashed #2a2a2a;
-    border-radius: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 16px;
-    margin-bottom: 36px;
-    background: rgba(255,255,255,0.02);
-  }
-
-  .photo-icon {
-    width: 80px; height: 80px;
-    opacity: 0.2;
-  }
-
-  .photo-label {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 600;
-    font-size: 28px;
-    color: #555;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-  }
-
-  /* BOTTOM CARDS */
-  .bottom-cards {
-    display: flex;
-    gap: 20px;
-    height: 300px;
-    margin-bottom: 40px;
-  }
-
-  .card-foto2 {
-    width: 200px;
-    border: 2px dashed #2a2a2a;
-    border-radius: 16px;
-    background: rgba(255,255,255,0.02);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    flex-shrink: 0;
-  }
-
-  .card-foto2 .photo-label {
-    font-size: 22px;
-  }
-
-  .card-review {
-    flex: 1;
-    background: #0D2020;
-    border-radius: 16px;
-    padding: 32px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-
-  .stars {
-    color: #FF5C00;
-    font-size: 38px;
-    letter-spacing: 4px;
-  }
-
-  .review-text {
-    font-family: 'Barlow', sans-serif;
-    font-style: italic;
-    font-size: 28px;
-    color: #FFFFFF;
-    line-height: 1.4;
-    font-weight: 400;
-  }
-
-  .review-author {
-    font-family: 'Barlow', sans-serif;
-    font-size: 22px;
-    color: #6E7B7C;
-  }
-
-  /* DIVIDER */
-  .orange-line {
-    width: 60px;
-    height: 4px;
-    background: #FF5C00;
-    border-radius: 2px;
-    margin-bottom: 32px;
-  }
-
-  /* FOOTER */
-  .footer-handle {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 800;
-    font-size: 38px;
-    color: #FFFFFF;
-    letter-spacing: 1px;
-  }
-
-  .footer-slogan {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 700;
-    font-size: 28px;
-    color: #FF5C00;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-top: 6px;
-  }
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
 </style>
 </head>
 <body>
-<div class="wrapper" data-document-role="page" data-label="Story">
-  <div class="header">
-    <div class="brand">
-      <div class="brand-icon">⚙</div>
-      <div class="brand-text">
-        <span class="brand-name">KRAKEN</span>
-        <span class="brand-sub">PERFORMANCE</span>
+<div data-document-role="page" data-label="Clientes" style="
+  width:1080px; height:1920px;
+  background:#0B0B0D;
+  font-family:'Barlow Condensed',sans-serif;
+  position:relative; overflow:hidden;
+">
+
+  <!-- Glow teal fondo -->
+  <div style="position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:900px;height:700px;background:radial-gradient(ellipse at center bottom,rgba(17,75,75,0.55) 0%,transparent 70%);pointer-events:none;"></div>
+
+  <!-- WRAPPER CONTENIDO -->
+  <div style="position:relative;z-index:1;width:100%;height:100%;padding:72px 60px 80px;display:flex;flex-direction:column;">
+
+    <!-- HEADER -->
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:40px;">
+      <div style="display:flex;align-items:center;gap:18px;">
+        <div style="width:80px;height:80px;border-radius:50%;background:#114B4B;border:2px solid #1a6b6b;display:flex;align-items:center;justify-content:center;font-size:28px;color:#6ecece;">⚙</div>
+        <div>
+          <div style="font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:38px;color:#fff;letter-spacing:3px;line-height:1;">KRAKEN</div>
+          <div style="font-family:'Barlow',sans-serif;font-size:18px;color:#6E7B7C;letter-spacing:4px;text-transform:uppercase;">PERFORMANCE</div>
+        </div>
+      </div>
+      <div style="background:#FF5C00;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:28px;letter-spacing:2px;padding:14px 30px;border-radius:50px;text-transform:uppercase;">★ NUESTROS CLIENTES</div>
+    </div>
+
+    <!-- FOTO PRINCIPAL -->
+    <div style="flex:1;border:2px dashed #2a2a2a;border-radius:20px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;margin-bottom:36px;background:rgba(255,255,255,0.02);">
+      <svg width="80" height="80" viewBox="0 0 80 80" fill="none"><rect x="4" y="14" width="72" height="52" rx="6" stroke="#555" stroke-width="3"/><circle cx="40" cy="40" r="14" stroke="#555" stroke-width="3"/><circle cx="40" cy="40" r="6" fill="#555"/><rect x="28" y="10" width="24" height="8" rx="3" fill="#555"/></svg>
+      <span style="font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:28px;color:#555;letter-spacing:3px;text-transform:uppercase;">TU FOTO AQUÍ</span>
+    </div>
+
+    <!-- CARDS INFERIORES -->
+    <div style="display:flex;gap:20px;height:300px;margin-bottom:40px;">
+      <div style="width:200px;border:2px dashed #2a2a2a;border-radius:16px;background:rgba(255,255,255,0.02);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;flex-shrink:0;">
+        <svg width="44" height="44" viewBox="0 0 80 80" fill="none"><rect x="4" y="14" width="72" height="52" rx="6" stroke="#555" stroke-width="3"/><circle cx="40" cy="40" r="12" stroke="#555" stroke-width="3"/></svg>
+        <span style="font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:22px;color:#555;letter-spacing:3px;text-transform:uppercase;">FOTO 2</span>
+      </div>
+      <div style="flex:1;background:#0D2020;border-radius:16px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="color:#FF5C00;font-size:38px;letter-spacing:4px;">★★★★★</div>
+        <div style="font-family:'Barlow',sans-serif;font-style:italic;font-size:28px;color:#fff;line-height:1.4;">"Calidad increíble, la instalé en 20 minutos. El motor quedó intacto después de la caída."</div>
+        <div style="font-family:'Barlow',sans-serif;font-size:22px;color:#6E7B7C;">— Comprador verificado · MercadoLibre</div>
       </div>
     </div>
-    <div class="tag-clientes">★ NUESTROS CLIENTES</div>
+
+    <!-- DIVIDER -->
+    <div style="width:60px;height:4px;background:#FF5C00;border-radius:2px;margin-bottom:32px;"></div>
+
+    <!-- FOOTER -->
+    <div style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:38px;color:#fff;">@krakenperformance</div>
+    <div style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:28px;color:#FF5C00;letter-spacing:2px;text-transform:uppercase;margin-top:6px;">PROTECCIÓN QUE NO SUELTA.</div>
+
   </div>
-
-  <div class="main-photo">
-    <svg class="photo-icon" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="4" y="14" width="72" height="52" rx="6" stroke="#555" stroke-width="3"/>
-      <circle cx="40" cy="40" r="14" stroke="#555" stroke-width="3"/>
-      <circle cx="40" cy="40" r="6" fill="#555"/>
-      <rect x="28" y="10" width="24" height="8" rx="3" fill="#555"/>
-    </svg>
-    <span class="photo-label">TU FOTO AQUÍ</span>
-  </div>
-
-  <div class="bottom-cards">
-    <div class="card-foto2">
-      <svg width="44" height="44" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="4" y="14" width="72" height="52" rx="6" stroke="#555" stroke-width="3"/>
-        <circle cx="40" cy="40" r="12" stroke="#555" stroke-width="3"/>
-      </svg>
-      <span class="photo-label">FOTO 2</span>
-    </div>
-
-    <div class="card-review">
-      <div class="stars">★★★★★</div>
-      <div class="review-text">"Calidad increíble, la instalé en 20 minutos. El motor quedó intacto después de la caída."</div>
-      <div class="review-author">— Comprador verificado · MercadoLibre</div>
-    </div>
-  </div>
-
-  <div class="orange-line"></div>
-
-  <div class="footer-handle">@krakenperformance</div>
-  <div class="footer-slogan">PROTECCIÓN QUE NO SUELTA.</div>
 </div>
 </body>
 </html>
