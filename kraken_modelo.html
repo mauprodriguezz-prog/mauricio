@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1080px; height: 1920px;
+    background-color: #0B0B0D;
+    font-family: 'Barlow Condensed', sans-serif;
+    overflow: hidden; position: relative;
+  }
+  body::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(ellipse at 50% 30%, rgba(17,75,75,0.45) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .wrapper {
+    width: 1080px; height: 1920px;
+    padding: 72px 60px 80px;
+    display: flex; flex-direction: column;
+    position: relative;
+  }
+  .header {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 50px;
+  }
+  .brand { display: flex; align-items: center; gap: 18px; }
+  .brand-icon {
+    width: 80px; height: 80px; border-radius: 50%;
+    background: #114B4B; border: 2px solid #1a6b6b;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; color: #6ecece;
+  }
+  .brand-text { display: flex; flex-direction: column; }
+  .brand-name { font-weight: 900; font-size: 38px; color: #fff; letter-spacing: 3px; line-height: 1; }
+  .brand-sub { font-family: 'Barlow', sans-serif; font-size: 18px; color: #6E7B7C; letter-spacing: 4px; text-transform: uppercase; }
+
+  .tag-disponible {
+    color: #4CD97B;
+    font-family: 'Barlow', sans-serif;
+    font-size: 26px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+  }
+  .tag-disponible::before { content: ''; display: inline-block; width: 12px; height: 12px; background: #4CD97B; border-radius: 50%; margin-right: 10px; vertical-align: middle; }
+
+  /* Big model name */
+  .model-section { margin-bottom: 50px; }
+  .model-eyebrow { font-family: 'Barlow', sans-serif; font-size: 22px; color: #6E7B7C; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 10px; }
+  .model-name {
+    font-weight: 900; font-size: 90px; color: #FFFFFF;
+    line-height: 0.9; letter-spacing: -1px; text-transform: uppercase;
+  }
+
+  /* Moto photo */
+  .moto-photo {
+    flex: 1;
+    border: 2px dashed #2a2a2a; border-radius: 20px;
+    display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 16px;
+    margin-bottom: 36px; background: rgba(255,255,255,0.02);
+    position: relative;
+  }
+  .tag-nuevo-badge {
+    position: absolute; top: 24px; right: 24px;
+    background: #FF5C00; color: #fff;
+    font-weight: 800; font-size: 24px; letter-spacing: 2px;
+    padding: 10px 24px; border-radius: 50px;
+  }
+  .photo-label { font-weight: 600; font-size: 28px; color: #555; letter-spacing: 3px; text-transform: uppercase; }
+
+  /* Info cards */
+  .info-row {
+    display: flex; gap: 20px; margin-bottom: 36px;
+  }
+  .info-card {
+    flex: 1;
+    background: #0D1A1A; border: 1px solid #1a3333;
+    border-radius: 14px; padding: 28px 32px;
+  }
+  .info-label { font-family: 'Barlow', sans-serif; font-size: 20px; color: #6E7B7C; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 8px; }
+  .info-value { font-weight: 800; font-size: 40px; color: #FFFFFF; }
+
+  /* Bottom banner */
+  .bottom-banner {
+    background: #FF5C00;
+    border-radius: 16px;
+    padding: 32px 40px;
+    display: flex; align-items: flex-start; justify-content: space-between;
+    margin-bottom: 32px;
+  }
+  .banner-model { font-weight: 900; font-size: 56px; color: #0B0B0D; line-height: 0.9; text-transform: uppercase; }
+  .banner-sub { font-family: 'Barlow', sans-serif; font-size: 24px; color: rgba(0,0,0,0.65); text-transform: uppercase; letter-spacing: 2px; margin-top: 10px; }
+
+  .footer {
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .footer-handle { font-weight: 800; font-size: 38px; color: #fff; }
+  .cta-btn {
+    background: #FF5C00; color: #fff;
+    font-weight: 800; font-size: 28px; letter-spacing: 1px;
+    padding: 20px 44px; border-radius: 50px;
+  }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <div class="brand">
+      <div class="brand-icon">⚙</div>
+      <div class="brand-text">
+        <span class="brand-name">KRAKEN</span>
+        <span class="brand-sub">PERFORMANCE</span>
+      </div>
+    </div>
+    <div class="tag-disponible">DISPONIBLE ✓</div>
+  </div>
+
+  <div class="moto-photo">
+    <div class="tag-nuevo-badge">NUEVO</div>
+    <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+      <rect x="4" y="14" width="72" height="52" rx="6" stroke="#555" stroke-width="3"/>
+      <circle cx="40" cy="40" r="14" stroke="#555" stroke-width="3"/>
+      <circle cx="40" cy="40" r="6" fill="#555"/>
+    </svg>
+    <span class="photo-label">FOTO DE LA MOTO</span>
+  </div>
+
+  <div class="info-row">
+    <div class="info-card">
+      <div class="info-label">Instalación</div>
+      <div class="info-value">20 min</div>
+    </div>
+    <div class="info-card">
+      <div class="info-label">Garantía</div>
+      <div class="info-value">Por choque</div>
+    </div>
+  </div>
+
+  <div class="bottom-banner">
+    <div>
+      <div class="banner-model">HONDA<br>CB500F</div>
+      <div class="banner-sub">DEFENSA DE MOTOR Y CARENADO</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-handle">@krakenperformance</div>
+    <div class="cta-btn">VER EN ML →</div>
+  </div>
+</div>
+</body>
+</html>
